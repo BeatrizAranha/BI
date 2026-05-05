@@ -1,0 +1,1 @@
+Este dashboard foi desenvolvido com base em dados públicos da ANEEL. A interpretação, padronização e modelagem dos campos seguiram as diretrizes do Módulo 10 da documentação oficial, assegurando aderência às definições regulatórias e consistência analítica.
